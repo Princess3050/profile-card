@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <article data-testid="test-profile-card">
+        <header>
+            <figure> 
+                <img data-testid="test-user-avatar" src="assets/pic.jpeg" alt="Portrait of Adebowale Bukola">
+            </figure>
+            <h2 data-testid="test-user-name">Adebowale Bukola</h2>
+        </header>
+            
+            <p 
+                data-testid="test-user-bio">A passionate web developer building modern, user friendly and beautiful designs just like you.
+            </p>
+        <p>Current Time: <span data-testid="test-user-time"></span></p>
+        <nav data-testid="test-user-social-links">
+            <ul>
+                <li>
+                    <a href="https://x.com/Buko11Bukola?t=WOK3CLVOE7e2Cg1gccmELA&s=09" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter" tabindex="1">Twitter</a>
+                </li>
+                <li>
+                    <a href=https://github.com/Princess3050 target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github" tabindex="2">GitHub</a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/in/bukola-adebowale-971637244?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin" tabindex="3">Linkedin</a>
+                </li>
+                <li>
+                    <a href="https://vm.tiktok.com/ZSHvJxtNdPvj8-8C6Ky/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-tiktok" tabindex="4">Tiktok</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <section>
+                <h3>Hobbies</h3>
+                <ul data-testid="test-user-hobbies">
+                    <li>Coding</li>
+                    <li>Design</li>
+                    <li>Music</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Dislikes</h3>
+                <ul data-testid="test-user-dislikes">
+                    <li>Dishonesty</li>
+                    <li>Slow Internet</li>
+                    <li>Bad energy</li>
+                </ul>
+            </section>
+        </main>
+    </article>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
