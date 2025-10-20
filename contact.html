@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+
+    <main>
+        
+        <form id="contact-form">
+            <h1>Contact Me</h1>
+            <label for="fullname">Full Name</label>
+            <input id="fullname" type="text" name="fullname" aria-describedby="name-error" data-testid="test-contact-name" />
+            <p id="name-error" class="error" data-testid="test-contact-error-name">Full name is required</p>
+
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" aria-describedby="email-error" data-testid="test-contact-email" />
+            <p id="email-error" class="error" data-testid="test-contact-error-email">Email is invalid</p>
+
+            <label for="subject">Subject</label>
+            <input id="subject" type="text" name="subject" aria-describedby="subject-error" data-testid="test-contact-subject" />
+            <p id="subject-error" class="error" data-testid="test-contact-error-subject">Subject is required</p>
+
+            <label for="message">Message</label>
+            <textarea id="message" aria-describedby="message-error" data-testid="test-contact-message"></textarea>
+            <p id="message-error" class="error" data-testid="test-contact-error-message">Message is required</p>
+
+            <button type="submit" data-testid="test-contact-submit">Submit button</button>
+            <p id="form-success" data-testid="test-contact-success" class="success"></p>
+        </form>
+    </main>
+
+
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
